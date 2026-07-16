@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+bella.db
+bella.db-shm
+bella.db-wal
+.pytest_cache/
+.vscode/
+.DS_Store
+*.egg-info/
+build/
+dist/
